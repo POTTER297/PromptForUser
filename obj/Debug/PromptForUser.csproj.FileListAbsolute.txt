@@ -1,0 +1,7 @@
+C:\Users\potte\source\repos\PromptForUser\PromptForUser\bin\Debug\PromptForUser.exe.config
+C:\Users\potte\source\repos\PromptForUser\PromptForUser\bin\Debug\PromptForUser.exe
+C:\Users\potte\source\repos\PromptForUser\PromptForUser\bin\Debug\PromptForUser.pdb
+C:\Users\potte\source\repos\PromptForUser\PromptForUser\obj\Debug\PromptForUser.csproj.AssemblyReference.cache
+C:\Users\potte\source\repos\PromptForUser\PromptForUser\obj\Debug\PromptForUser.csproj.CoreCompileInputs.cache
+C:\Users\potte\source\repos\PromptForUser\PromptForUser\obj\Debug\PromptForUser.exe
+C:\Users\potte\source\repos\PromptForUser\PromptForUser\obj\Debug\PromptForUser.pdb
